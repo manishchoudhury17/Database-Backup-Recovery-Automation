@@ -1,0 +1,10 @@
+-- expdp_schema.par
+-- Data Pump export parameter file for schema-only export.
+-- Usage: expdp system/Password@localhost/XEPDB1 PARFILE=expdp_schema.par
+
+DIRECTORY=DATA_PUMP_DIR
+DUMPFILE=hr_admin_%U.dmp
+LOGFILE=hr_admin_export.log
+SCHEMAS=HR_ADMIN
+PARALLEL=2
+COMPRESSION=ALL

@@ -1,0 +1,10 @@
+# OS
+.DS_Store
+
+# Dumps / backups (paths vary per env)
+*.dmp
+*.log
+*.bkp
+
+# Editors
+*.swp

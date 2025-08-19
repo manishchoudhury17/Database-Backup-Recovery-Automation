@@ -1,0 +1,9 @@
+-- impdp_schema.par
+-- Data Pump import parameter file for schema-only import.
+-- Usage: impdp system/Password@localhost/XEPDB1 PARFILE=impdp_schema.par
+
+DIRECTORY=DATA_PUMP_DIR
+DUMPFILE=hr_admin_%U.dmp
+LOGFILE=hr_admin_import.log
+REMAP_SCHEMA=HR_ADMIN:HR_ADMIN_RESTORED
+PARALLEL=2

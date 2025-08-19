@@ -1,0 +1,7 @@
+-- restore_recover.rman
+-- RMAN restore/recover example. USE WITH CAUTION in non-prod only.
+
+STARTUP MOUNT;
+RESTORE DATABASE;
+RECOVER DATABASE;
+ALTER DATABASE OPEN RESETLOGS;

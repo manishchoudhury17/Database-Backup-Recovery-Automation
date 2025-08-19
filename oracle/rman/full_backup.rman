@@ -1,0 +1,11 @@
+-- full_backup.rman
+-- RMAN script for full database backup (adjust destinations).
+
+RUN {
+  CONFIGURE CONTROLFILE AUTOBACKUP ON;
+  BACKUP DATABASE PLUS ARCHIVELOG
+    FORMAT '/u01/app/oracle/backup/full_%d_%T_%U.bkp'
+    TAG 'FULL_BACKUP';
+  CROSSCHECK BACKUP;
+  LIST BACKUP SUMMARY;
+}
